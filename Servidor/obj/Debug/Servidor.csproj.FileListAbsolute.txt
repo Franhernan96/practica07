@@ -1,0 +1,10 @@
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\bin\Debug\Servidor.exe.config
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\bin\Debug\Servidor.exe
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\bin\Debug\Servidor.pdb
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\bin\Debug\Protocolo.dll
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\bin\Debug\Protocolo.pdb
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\obj\Debug\Servidor.csproj.AssemblyReference.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\obj\Debug\Servidor.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\obj\Debug\Servidor.csproj.Up2Date
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\obj\Debug\Servidor.exe
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Servidor\obj\Debug\Servidor.pdb

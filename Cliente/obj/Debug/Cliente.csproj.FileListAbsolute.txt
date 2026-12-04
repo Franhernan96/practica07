@@ -1,0 +1,13 @@
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\bin\Debug\Cliente.exe.config
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\bin\Debug\Cliente.exe
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\bin\Debug\Cliente.pdb
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\bin\Debug\Protocolo.dll
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\bin\Debug\Protocolo.pdb
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.csproj.AssemblyReference.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.FrmValidador.resources
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.Properties.Resources.resources
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.csproj.GenerateResource.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.csproj.Up2Date
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.exe
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Cliente\obj\Debug\Cliente.pdb

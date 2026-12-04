@@ -1,0 +1,6 @@
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\bin\Debug\Protocolo.dll
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\bin\Debug\Protocolo.pdb
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\obj\Debug\Protocolo.csproj.AssemblyReference.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\obj\Debug\Protocolo.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\obj\Debug\Protocolo.dll
+C:\Users\User\Documents\2026-B\Aplicaiones Distribuidas\Prácticas AD\P07\AD_PA01_2024A-master\AD_PA01_2024A\Protocolo\obj\Debug\Protocolo.pdb
